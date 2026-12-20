@@ -1,6 +1,6 @@
 # Arclune interfaces
 
-The ABI and the contract addresses that [Arclune](https://arclune-app.vercel.app) uses on Robinhood Chain, as plain JSON
+The ABI and the contract addresses that [Arclune](https://arclune-apps.vercel.app) uses on Robinhood Chain, as plain JSON
 and as typed constants for [viem](https://viem.sh).
 
 Arclune has no contracts of its own besides the token that each Launchpad creator deploys. Everything else is public
