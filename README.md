@@ -6,8 +6,6 @@ and as typed constants for [viem](https://viem.sh).
 Arclune has no contracts of its own besides the token that each Launchpad creator deploys. Everything else is public
 infrastructure, and this repository lists where it lives.
 
-## Files
-
 | Path | Contents |
 | :--- | :--- |
 | `abi/ArcluneToken.json` | The ABI of the Launchpad token. Source in [Arclune-apps/contracts](https://github.com/Arclune-apps/contracts) |
@@ -51,12 +49,10 @@ its fixed supply.
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/Arclune-apps/contracts) | The token source and a script that rebuilds its bytecode |
-| [verify](https://github.com/Arclune-apps/verify) | Checks that an address is an Arclune token |
-| [api](https://github.com/Arclune-apps/api) | The public read API |
+[contracts](https://github.com/Arclune-apps/contracts) (the token source and a script that rebuilds its bytecode) ·
+[verify](https://github.com/Arclune-apps/verify) (checks that an address is an Arclune token) ·
+[api](https://github.com/Arclune-apps/api) (the public read API)
 
 ## License
 
-[MIT](LICENSE)
+MIT
